@@ -7,23 +7,23 @@ class MeshstackCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.0/meshstack-cli_0.12.0_darwin_arm64.tar.gz"
-      sha256 "4d5a8e90e687c6c7f91ab8e0b7470031639a45d1f506e5cb41b74ab51751c1d4"
+      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.1/meshstack-cli_0.12.1_darwin_arm64.tar.gz"
+      sha256 "d460cf0bcbc63bb5527ce56f3c463a611a54806b9140b35445a4b973018db23f"
     end
     on_intel do
-      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.0/meshstack-cli_0.12.0_darwin_amd64.tar.gz"
-      sha256 "56716190fe1a5792125732a91f6ddb20183a89d3f2344bbdbaacfcd1b8f2cdb2"
+      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.1/meshstack-cli_0.12.1_darwin_amd64.tar.gz"
+      sha256 "75ee5ae5c9da3a1cf2ad142c3c3915ed34b45e2f0d146e3a23908768c6006b0b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.0/meshstack-cli_0.12.0_linux_arm64.tar.gz"
-      sha256 "d1633220f7ce35df1d65e1b3e7353e70359f1e6048f5c8f6d4aa887e03925b3b"
+      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.1/meshstack-cli_0.12.1_linux_arm64.tar.gz"
+      sha256 "6cabf4defe486cfa329a8c13e420fb3f4cfddc6e3728d6b34abf04640eec99f3"
     end
     on_intel do
-      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.0/meshstack-cli_0.12.0_linux_amd64.tar.gz"
-      sha256 "9a750caf53c8d2f9ef459d75cc2f527113ea19e5b1e74e9bedd7bfbfafb7e148"
+      url "https://github.com/meshcloud/meshstack-cli/releases/download/v0.12.1/meshstack-cli_0.12.1_linux_amd64.tar.gz"
+      sha256 "e8b2716d59da28d3ab3016a00f43541eb97ef507b484e24ee3d00dd2eb382ba1"
     end
   end
 
